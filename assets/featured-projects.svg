@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 254" width="920" height="254" role="img" aria-labelledby="title desc">
+ <title id="title">Selected project mix</title><desc id="desc">Six featured personal projects: four mobile utilities, one developer tool, and one racing game.</desc>
+ <rect x="1" y="1" width="918" height="252" rx="18" fill="#101827" stroke="#334155" stroke-width="1.5"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif">
+  <text x="32" y="37" font-size="13" font-weight="600" fill="#93C5FD" letter-spacing="2">SELECTED PROJECT MIX</text>
+  <text x="32" y="70" font-size="26" font-weight="700" fill="#F1F5F9">6 featured personal projects</text>
+  <text x="32" y="95" font-size="14" fill="#CBD5E1">Distribution by primary project area</text>
+  <g font-size="15" fill="#F1F5F9">
+   <text x="32" y="130" font-weight="600">Mobile utilities</text><text x="32" y="174" font-weight="600">Developer tooling</text><text x="32" y="218" font-weight="600">Game development</text>
+  </g>
+  <g fill="#29364A"><rect x="246" y="111" width="590" height="24" rx="6"/><rect x="246" y="155" width="590" height="24" rx="6"/><rect x="246" y="199" width="590" height="24" rx="6"/></g>
+  <rect x="246" y="111" width="590" height="24" rx="6" fill="#60A5FA"/>
+  <rect x="246" y="155" width="147.5" height="24" rx="6" fill="#34D399"/>
+  <rect x="246" y="199" width="147.5" height="24" rx="6" fill="#C4B5FD"/>
+  <g fill="#F8FAFC" font-size="17" font-weight="700" text-anchor="middle"><text x="874" y="130">4</text><text x="874" y="174">1</text><text x="874" y="218">1</text></g>
+ </g>
+</svg>

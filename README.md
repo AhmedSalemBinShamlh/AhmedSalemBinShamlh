@@ -27,6 +27,22 @@ My focus is practical: measure first, improve the implementation, and verify the
 | **Reliability** | Transactions, concurrency, background jobs, Sidekiq, AWS SQS |
 | **Developer experience** | Diagnostics, automated testing, Git, CI/CD |
 
+## Engineering at a glance
+
+The workflow below summarizes the engineering practices I focus on, not the architecture of any private system.
+
+```mermaid
+flowchart LR
+    A["REST API"] --> B["Ruby on Rails"]
+    B --> C["Active Record"]
+    C --> D["PostgreSQL primary"]
+    C --> E["Read replica"]
+    B --> F["Background jobs"]
+    F --> G["Sidekiq / SQS"]
+    B --> H["Diagnostics & tests"]
+    H --> I["Measure and improve"]
+```
+
 ## Selected personal projects
 
 These are projects I have actively worked on. Private development projects are described at a high level; their source is not linked here.
@@ -39,6 +55,12 @@ These are projects I have actively worked on. Private development projects are d
 | **Final Price** | Android price comparison tool focused on exact product variants and final prices. |
 | **Wasla** | Android wearable companion project exploring battery history, phone integration and health data export. |
 | **Maqate** | Offline Android video library and player with local file discovery, search and playback controls. |
+
+## Featured project mix
+
+![Featured projects: 4 mobile utilities, 1 developer tool, and 1 racing game.](./assets/featured-projects.svg)
+
+*Counts reflect the six selected personal projects above, not repository size, contribution volume, or skill ratings.*
 
 ## Public repository work
 
