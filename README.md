@@ -1,27 +1,54 @@
-# Hi, I'm Ahmed Salem Bin Shamlh 👋
+<div align="center">
 
-**Ruby on Rails Backend Developer · PostgreSQL · API Design · Performance Engineering**
+# Ahmed Salem Bin Shamlh
 
-I build reliable backend services and enjoy making systems faster, easier to maintain, and easier to operate. My interests are database performance, clean application design, and practical developer tooling.
+### Ruby on Rails Backend Developer
 
-## What I work on
+**PostgreSQL · API design · Database performance · Reliable systems**
 
-| Focus | Topics |
-| --- | --- |
-| Backend engineering | Ruby, Ruby on Rails, REST APIs, Active Record |
-| Database performance | PostgreSQL, query optimization, indexing, replication, read/write routing |
-| Background processing | Sidekiq, asynchronous jobs, AWS SQS |
-| Engineering practices | Automated tests, Git, CI/CD, observability |
-| Side projects | Android and desktop apps, automation, and game development |
+[LinkedIn](https://www.linkedin.com/in/ahmed-bin-shamlh-6b850421a/) · [Public repositories](https://github.com/AhmedSalemBinShamlh?tab=repositories)
 
-## Selected public projects
+</div>
 
-- [QuizU](https://github.com/AhmedSalemBinShamlh/QuizU) — A Flutter quiz app built for the Okoul challenge.
-- [demo_app](https://github.com/AhmedSalemBinShamlh/demo_app) — A Ruby demo project.
-- [Calculator](https://github.com/AhmedSalemBinShamlh/Calculator), [Notepad](https://github.com/AhmedSalemBinShamlh/Notepad), and [Bank](https://github.com/AhmedSalemBinShamlh/Bank) — Windows Forms practice projects.
+---
 
-I also explore open-source projects such as [Ruby on Rails](https://github.com/rails/rails) and [Active Record proxy adapters](https://github.com/Nasdaq/active_record_proxy_adapters).
+## About me
 
-## Connect
+I work on backend systems with Ruby on Rails and PostgreSQL. I enjoy understanding how applications behave under load, making database access more efficient, and building tools that make everyday engineering work easier.
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-bin-shamlh-6b850421a/) · [GitHub repositories](https://github.com/AhmedSalemBinShamlh?tab=repositories)
+My focus is practical: measure first, improve the implementation, and verify the result with tests.
+
+## Engineering focus
+
+| Area | Technologies & practices |
+| :--- | :--- |
+| **Backend** | Ruby, Ruby on Rails, Active Record, REST APIs |
+| **Data** | PostgreSQL, query plans, indexes, replication, read/write routing |
+| **Reliability** | Transactions, concurrency, background jobs, Sidekiq, AWS SQS |
+| **Developer experience** | Diagnostics, automated testing, Git, CI/CD |
+
+## Selected personal projects
+
+These are projects I have actively worked on. Private development projects are described at a high level; their source is not linked here.
+
+| Project | What it does |
+| :--- | :--- |
+| **Lesh Batee?** | Rails diagnostics tooling for request timings, database queries and primary/replica routing. |
+| **Bayshore Rush** | Original arcade racing game for Android and Windows, with 3D tracks, AI racing, abilities and automated builds. |
+| **Qisma** | Expense-sharing app with groups, permission roles, split calculations and settlement records; a local prototype. |
+| **Final Price** | Android price comparison tool focused on exact product variants and final prices. |
+| **Wasla** | Android wearable companion project exploring battery history, phone integration and health data export. |
+| **Maqate** | Offline Android video library and player with local file discovery, search and playback controls. |
+
+## Public repository work
+
+- [demo_app](https://github.com/AhmedSalemBinShamlh/demo_app) — Rails and PostgreSQL read/write-routing experiment; adding automated validation of database connections.
+- [meshenger-android](https://github.com/AhmedSalemBinShamlh/meshenger-android) — Open-source Android fork; added verified build automation for both Google and F-Droid variants.
+
+---
+
+<div align="center">
+
+**Build. Measure. Improve.**
+
+</div>
