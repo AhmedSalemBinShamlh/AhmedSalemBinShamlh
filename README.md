@@ -43,6 +43,19 @@ flowchart LR
     H --> I["Measure and improve"]
 ```
 
+## Performance improvement loop
+
+A practical improvement method for backend engineering:
+
+```mermaid
+flowchart LR
+    A["Measure request and DB latency"] --> B["Locate repeated or slow SQL"]
+    B --> C["Inspect query plan"]
+    C --> D["Change query, index or routing"]
+    D --> E["Run regression tests"]
+    E --> A
+```
+
 ## Selected personal projects
 
 These are projects I have actively worked on. Private development projects are described at a high level; their source is not linked here.
@@ -66,6 +79,12 @@ These are projects I have actively worked on. Private development projects are d
 
 - [demo_app](https://github.com/AhmedSalemBinShamlh/demo_app) — Rails and PostgreSQL read/write-routing experiment; adding automated validation of database connections.
 - [meshenger-android](https://github.com/AhmedSalemBinShamlh/meshenger-android) — Open-source Android fork; added verified build automation for both Google and F-Droid variants.
+
+## Public repository languages
+
+![Language composition of the public demo_app repository, from GitHub's language byte counts.](./assets/demo-app-languages.svg)
+
+*Snapshot of [demo_app](https://github.com/AhmedSalemBinShamlh/demo_app) on 26 December 2026. GitHub measures bytes by language; this chart does not represent my skill levels, private repositories, or individual contribution counts.*
 
 ---
 

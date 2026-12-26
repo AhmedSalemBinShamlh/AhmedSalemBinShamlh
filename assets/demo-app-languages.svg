@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 274" width="920" height="274" role="img" aria-labelledby="title desc">
+<title id="title">Public demo_app language composition</title>
+<desc id="desc">GitHub language byte counts on December 26, 2026: Ruby 26,832 bytes, HTML 5,651 bytes, Dockerfile 1,885 bytes, JavaScript 947 bytes, CSS 721 bytes, Shell 191 bytes.</desc>
+<rect x="1" y="1" width="918" height="272" rx="18" fill="#101827" stroke="#334155" stroke-width="1.5"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="32" y="37" font-size="13" font-weight="600" fill="#93C5FD" letter-spacing="2">PUBLIC REPOSITORY SNAPSHOT</text>
+<text x="32" y="71" font-size="26" font-weight="700" fill="#F1F5F9">demo_app · Language composition</text>
+<text x="32" y="97" font-size="14" fill="#CBD5E1">Measured by GitHub language bytes · 26 Dec 2026</text>
+<defs><clipPath id="rounded"><rect x="32" y="117" width="856" height="24" rx="7"/></clipPath></defs><g clip-path="url(#rounded)">
+<rect x="32.000" y="117" width="634.008" height="24" fill="#F87171"/>
+<rect x="666.008" y="117" width="133.526" height="24" fill="#FB923C"/>
+<rect x="799.534" y="117" width="44.540" height="24" fill="#60A5FA"/>
+<rect x="844.074" y="117" width="22.376" height="24" fill="#FACC15"/>
+<rect x="866.451" y="117" width="17.036" height="24" fill="#A78BFA"/>
+<rect x="883.487" y="117" width="4.513" height="24" fill="#34D399"/>
+</g>
+<rect x="32" y="166" width="12" height="12" rx="3" fill="#F87171"/><text x="53" y="177" font-size="16" font-weight="600" fill="#F1F5F9">Ruby <tspan fill="#CBD5E1" font-weight="400">74.1%</tspan></text><text x="53" y="195" fill="#94A3B8" font-size="12">26,832 bytes</text>
+<rect x="318" y="166" width="12" height="12" rx="3" fill="#FB923C"/><text x="339" y="177" font-size="16" font-weight="600" fill="#F1F5F9">HTML <tspan fill="#CBD5E1" font-weight="400">15.6%</tspan></text><text x="339" y="195" fill="#94A3B8" font-size="12">5,651 bytes</text>
+<rect x="604" y="166" width="12" height="12" rx="3" fill="#60A5FA"/><text x="625" y="177" font-size="16" font-weight="600" fill="#F1F5F9">Dockerfile <tspan fill="#CBD5E1" font-weight="400">5.2%</tspan></text><text x="625" y="195" fill="#94A3B8" font-size="12">1,885 bytes</text>
+<rect x="32" y="212" width="12" height="12" rx="3" fill="#FACC15"/><text x="53" y="223" font-size="16" font-weight="600" fill="#F1F5F9">JavaScript <tspan fill="#CBD5E1" font-weight="400">2.6%</tspan></text><text x="53" y="241" fill="#94A3B8" font-size="12">947 bytes</text>
+<rect x="318" y="212" width="12" height="12" rx="3" fill="#A78BFA"/><text x="339" y="223" font-size="16" font-weight="600" fill="#F1F5F9">CSS <tspan fill="#CBD5E1" font-weight="400">2.0%</tspan></text><text x="339" y="241" fill="#94A3B8" font-size="12">721 bytes</text>
+<rect x="604" y="212" width="12" height="12" rx="3" fill="#34D399"/><text x="625" y="223" font-size="16" font-weight="600" fill="#F1F5F9">Shell <tspan fill="#CBD5E1" font-weight="400">0.5%</tspan></text><text x="625" y="241" fill="#94A3B8" font-size="12">191 bytes</text>
+</g></svg>
